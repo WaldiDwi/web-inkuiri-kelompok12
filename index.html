@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Kel. Bertiga</title>
+    <link rel="stylesheet" href="tugaskelbertiga.css">
+</head>
+<body>
+
+    <section>
+        <h2 class="logo2">Web Repositori Hasil Belajar Kelas X</h2>
+        <p class="logo3">Integrasi Materi Pengelolaan Sampah</p>
+
+        <nav class="navbar">
+        <div>
+            <h3 class="logo">Inkuiri Kolaboratif</h3>
+        </div>
+        <ul class="menu">
+            <li><a href="#pengumpulan">Pengumpulan</a></li>
+            <li><a href="#Hasil">Hasil</a></li>
+            <li><a href="#dokumentasi">Dokumentasi</a></li>
+        </ul>
+
+        <button class="tombollogin">Login</button>
+
+        <style>
+            .tombollogin {
+                color: rgb(137, 118, 11);
+                background-color: white;
+                text-align: center;
+                border: none;
+                padding: 15px, 15px;
+                border-radius: 7px;
+                cursor: pointer;
+                margin-left: 20px;
+            }
+
+            .tombollogin:hover {
+                background-color: rgba(245, 245, 245, 0.852);
+            }
+            </style>
+
+    </nav>
+    </section>
+
+    
+
+    <center>
+        <div class="container">
+            
+
+        <form id="Pengumpulan" class="form">
+
+            <h2 class="H2">Upload Hasil Belajar</h2>
+
+            <div class="kotak">
+                <h3 class="isi">Masukkan Nama:</h3>
+                <input type="text" id="nama" placeholder="Masukkan Nama Lengkap" required>
+            </div>
+            
+            <div class="kotak">
+                <h3 class="isi">Pilih Rombel:</h3>
+                <select id="kelas" required>
+                    <option value="">- Pilih Rombelmu! -</option>
+                    <option>X PPLG 1</option>
+                    <option>X PPLG 2</option>
+                    <option>X PPLG 3</option>
+                    <option>X PPLG 4</option>
+                    <option>X DKV 1</option>
+                    <option>X DKV 2</option>
+                    <option>X DKV 3</option>
+                    <option>X TJKT 1</option>
+                    <option>X TJKT 2</option>
+                    <option>X TJKT 3</option>
+                    <option>X TJKT 4</option>
+                    <option>X KLN 1</option>
+                    <option>X KLN 2</option>
+                    <option>X HTL 2</option>
+                    <option>X HTL 2</option>
+                    <option>X MPLB 1</option>
+                    <option>X MPLB 2</option>
+                    <option>X PMN 1</option>
+                </select>
+            </div>
+            
+            <div>
+                <h3 class="isi">Pilih Mata Pelajaran:</h3>
+                <select id="mapel" required>
+                    <option value="">- Pilih Mata Pelajaran -</option>
+                    <option value="pipas">PIPAS</option>
+                    <option value="mtk">Matematika</option>
+                    <option value="agama">PABP</option>
+                    <option value="pancasila">Sejarah</option>
+                    <option value="jurusan">DPK (Kejuruan)</option>
+                    <option value="PJOK">PJOK</option>
+                    <option value="PP">PP (Pendidikan Pancasila)</option>
+                </select>
+            </div>
+            
+            <div class="kotak">
+                <h3 class="isi">Hasil Pemahaman / Catatan Belajar:</h3>
+                <textarea id="tugas" placeholder="Tuliskan Pemahaman Kamu Tentang Materi Ini.." required></textarea>
+            </div>
+
+            <div class="kotak">
+                <h3 class="isi">Unggah Berkas Hasil Karya:<h3>
+                <input type="file">
+            </div>
+            
+            <div class="isi">
+                <button type="submit" class="pajang" required>Simpan & Pajang Karya</button>
+                
+            </div>
+                <style>
+                    .pajang:hover {
+                        background-color: rgb(64, 96, 193);
+                    }
+                </style>
+            <br>
+        </form>
+    </center>
+    
+    <h2 id="Hasil" class="h2">Daftar Hasil Belajar Siswa</h2>
+
+        <div class="containerkartu">
+            
+            <div class="form3">
+                <div>
+                    <h5 class="pipas">PIPAS</h5>
+                </div>
+
+                <h4>Analisis Dampak Sampah Plastik Terhadap Lingkungan</h4>
+                <p class="p2">Oleh: <b>Waldi Dwi Sasono</b> | Kelas: X PPLG 2</p>
+                <p class="P">Pengelolaan sampah daur ulang dapat mengurangi limbah di TPS sebesar 30%. Sampah anorganik seperti botol bekas diolah menjadi kerajinan dan minyak jelantah menjadi biodiesel...</p>
+            </div>
+            <br>
+            <div class="form3">
+                <div>
+                    <h5 class="sejarah">Sejarah</h5>
+                </div>
+
+                <h4>Sejarah Penanganan Sampah dari Masa ke Masa</h4>
+                <p class="p2">Oleh: <b>Waldi Dwi Sasono</b> | Kelas: X PPLG 2</p>
+                <p class="P">Studi mengenai bagaimana masyarakat zaman dahulu memanfaatkan sampah organik sebagai pupuk alami sebelum maraknya penggunaan kantong plastik dengan bukti Kjokkenmoddinger...</p>
+            </div>
+            <br>
+            <div class="form3">
+                <div>
+                    <h5 class="pbap">PABP</h5>
+                </div>
+
+                <h4>Tinjauan Etika dan Kebersihan Lingkungan dalam Pandangan Agama</h4>
+                <p class="p2">Oleh: <b>Ray Ramadhan</b> | Kelas: X PPLG 2</p>
+                <p class="P">Kebersihan sebagian dari iman. Mengelola sampah rumah tangga dengan baik adalah bentuk tanggung jawab moral terhadap sesama manusia dan alam...</p>
+            </div> 
+            <br>
+            </div>
+
+            <div class="containerkartu">
+
+            <div class="form3">
+                <div>
+                    <h5 class="mtk">Matematika</h5>
+                </div>
+
+                <h4>Menghitung dan Menganalisa Data Pengelolaan Tong Sampah</h4>
+                <p class="p2">Oleh: <b>Ray Ramadhan</b> | Kelas: X PPLG 2</p>
+                <p class="P">Dengan mengelola dan menganalisa data tong sampah, kita bisa tahu dimana letak kesadaran masyarakat sekolah tepatnya para murid untuk membuang sampah sesuai jenisnya dan...</p>
+            </div> 
+            <br>
+            <div class="form3">
+                <div>
+                    <h5 class="dpk">Kejuruan</h5>
+                </div>
+
+                <h4>Inovasi Demi Membangun Masa Depan Yang Bersih</h4>
+                <p class="p2">Oleh: <b>Shidqi Oktaviandi Muchtar</b> | Kelas: X PPLG 2</p>
+                <p class="P">Inovasi muncul untuk problem solving. Apa gunanya teknologi jika tak digunakan dengan benar Karenanya kami mempunyai ide untuk menyelesaikan masalah pengelolaan sampah dengan cara...</p>
+            </div>
+            <br>
+            <div class="form3">
+                <div>
+                    <h5 class="pjok">PJOK</h5>
+                </div>
+
+                <h4>Kesadaran Untuk Membersihkan Sekitar</h4>
+                <p class="p2">Oleh: <b>Waldi Dwi Sasono</b> | Kelas: X PPLG 2</p>
+                <p class="P">Memungut sampah bukanlah pekerjaan kotor, melainkan sebuah kesadaran untuk membuat lingkungan menjadi lebih asri dan bersih...</p>
+            </div> 
+
+            </div>
+            
+            <div class="containerkartu">
+
+            <div class="form3">
+                <div>
+                    <h5 class="pp">PP</h5>
+                </div>
+
+                <h4>Membangung Kebiasaan Dengan Jadwal Tersusun</h4>
+                <p class="p2">Oleh: <b>Shidqi Oktaviandi Muchtar</b> | Kelas: X PPLG 2</p>
+                <p class="P">Terjadwal untuk mengelola sampah, memilah sampah, dan mengolah sampah agar menjadi kebiasaan...</p>
+
+                <style>
+                    .pp {
+                        background-color: coral;
+                        color: white;
+                        text-align: left;
+                        margin-left: 30px;
+                        max-width: fit-content;
+                        padding-right: 5px;
+                        padding-left: 5px;
+                    }
+                </style>
+
+            </div>
+
+            </div>
+            
+            <h2 id="dokumentasi" class="h2">Pajangan Dokumentasi Siswa</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="gambar/PIPAS.png" alt="Dokumentasi" class="card-img">
+                <h3 class="judul-card">Dokumentasi PIPAS</h3>
+                <p class="isi-card">Dari: <b>Waldi Dwi Sasono</b> | X PPLG 2</p>
+                <button class="btn-card">Lihat Detailnya</button>
+            </div>
+
+            <div class="card">
+                <img src="gambar/Sejarah.png" alt="Dokumentasi" class="card-img">
+                <h3 class="judul-card">Dokumentasi Sejarah</h3>
+                <p class="isi-card">Dari: <b>Ray Ramadhan</b> | X PPLG 2</p>
+                <button class="btn-card">Lihat Detailnya</button>
+            </div>
+
+            <div class="card">
+                <img src="gambar/DPK.png" alt="Dokumentasi" class="card-img">
+                <h3 class="judul-card">Dokumentasi DPK</h3>
+                <p class="isi-card">Dari: <b>Shidqi Oktaviandi Muchtar</b> | X PPLG 2</p>
+                <button class="btn-card">Lihat Detailnya</button>
+            </div>
+
+            <div class="card">
+                <img src="gambar/PJOK.png" alt="Dokumentasi" class="card-img">
+                <h3 class="judul-card">Dokumentasi PJOK</h3>
+                <p class="isi-card">Dari: <b>Waldi Dwi Sasono</b> | X PPLG 2</p>
+                <button class="btn-card">Lihat Detailnya</button>
+            </div>
+
+            <style>
+                .btn-card:hover {
+                    background-color: rgb(64, 96, 193);
+                }
+            </style>
+
+        </div>
+        </form>
+        </div>
+
+    <div class="banner-bawah">
+        <br>
+        <h2>Thanks for visiting OUR website!</h2>
+        <p class="pAkhir2">"Teruslah belajar dari kesalahan. Kalau tidak ada kesalahan, maka bersyukurlah"</p>
+        <br>
+        <h5 class="pAkhir">Waldi Dwi Sasono - Shidqi Oktaviandi Muchtar - Ray Ramadhan | Copyright 2028</h5>
+        <p class="pengakuan">Beberapa foto kami ambil dari internet</p>
+
+        <style>
+            .pAkhir {
+                text-align: center;
+                color: gold;
+            }
+
+            .pAkhir2 {
+                text-align: center;
+            }
+
+            .pengakuan {
+                color: rgb(49, 45, 45);
+                text-align: center;
+            }
+        </style>
+        
+    </div>
+        </div>
+</body>
+</html>
